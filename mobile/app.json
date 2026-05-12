@@ -1,0 +1,39 @@
+{
+  "expo": {
+    "name": "Robb",
+    "slug": "robb",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "scheme": "robb",
+    "userInterfaceStyle": "dark",
+    "icon": "./assets/icon.png",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#0f1117"
+    },
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.robb.app",
+      "infoPlist": {
+        "NSCameraUsageDescription": "Robb uses your camera to photograph completed work as proof of completion.",
+        "NSPhotoLibraryUsageDescription": "Robb can attach photos from your library to submission proof.",
+        "NSLocationWhenInUseUsageDescription": "Robb attaches GPS coordinates to proof photos to verify job site location."
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#0f1117"
+      },
+      "package": "com.robb.app",
+      "permissions": ["CAMERA", "READ_EXTERNAL_STORAGE", "ACCESS_FINE_LOCATION"]
+    },
+    "plugins": [
+      "expo-router",
+      "expo-camera",
+      ["expo-image-picker", { "photosPermission": "Allow Robb to attach job site photos." }],
+      ["expo-location", { "locationWhenInUsePermission": "Allow Robb to tag photos with your job site GPS coordinates." }]
+    ]
+  }
+}
